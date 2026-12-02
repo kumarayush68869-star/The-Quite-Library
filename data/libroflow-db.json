@@ -1,0 +1,181 @@
+{
+  "users": [
+    {
+      "id": "usr_e5e8ede032d4b1dd",
+      "email": "ayush",
+      "full_name": "Library Owner",
+      "role": "admin",
+      "passwordHash": "e102d628e20267d0dfa166d9f7c9a5d5:164e43d4cad8b9e3dc3ef032a408f8896c605edb7734c10e1a4330c3d5ebafec265ac2f9f6aa8fe5366e34d58896888bd510fb82d9e3ea2c68703b3171f6bd88",
+      "created_date": "2026-12-02T07:07:06.188Z",
+      "mfaEnabled": false
+    },
+    {
+      "id": "usr_923ade5673d51329",
+      "email": "kumarayush68869@gmail.com",
+      "full_name": "Library Owner",
+      "role": "admin",
+      "passwordHash": "691994eb122ac958ef3e3432f7c122b6:b326c253b320804c06ccb60f803f970110cf81a079401ef1cf89bf0ff4f03d9ad6857b1b1e4560007a8a5d13e67c79ef15fcc692b3e60aaa8b8cef60c761dee8",
+      "created_date": "2026-12-02T07:07:26.216Z",
+      "mfaEnabled": false
+    }
+  ],
+  "sessions": [
+    {
+      "token": "c0eb1687ed923058239e5d7b59671151b83eda86594883b02a4fe5e2892139fd",
+      "userId": "usr_923ade5673d51329",
+      "createdAt": "2026-12-02T07:07:26.341Z",
+      "expiresAt": "2026-12-09T07:07:26.341Z"
+    }
+  ],
+  "settings": {
+    "id": "settings_default",
+    "created_date": "2026-12-02T07:07:06.114Z",
+    "updated_date": "2026-12-02T07:07:06.114Z",
+    "created_by_id": "system",
+    "libraryName": "LibroFlow Study Library",
+    "logoUrl": "",
+    "address": "42 Academic Plaza, Civil Lines, New Delhi 110054",
+    "phone": "+91 98110 42080",
+    "email": "admissions@libroflow.edu.in",
+    "hoursText": "Mon – Sun · 6:00 AM to 11:00 PM",
+    "heroTitle": "A focused space to learn, read and achieve more.",
+    "heroSubtitle": "Quiet study spaces, dependable facilities, real-time attendance tracking and flexible membership options designed for serious learners.",
+    "heroImage": "",
+    "apkUrl": "",
+    "about": "We are a single-location study library built for students who want a calm, distraction-free place to prepare. Ergonomic study desks, high-speed fiber internet, quiet reading zones, and transparent digital membership tracking make every study session effortless. Update this introduction anytime from the Admin Panel.",
+    "rules": "Maintain complete silence inside the reading hall and keep devices on silent mode.\nCarry your digital Library ID and mark attendance on entry and exit using the entrance QR code.\nKeep study desks, personal belongings, and shared facilities tidy at all times.\nRespect the daily permitted study hours of your selected membership plan.",
+    "facilities": [
+      {
+        "title": "Silent study halls",
+        "text": "Individually partitioned oak desks with warm task lamps and ergonomic seating."
+      },
+      {
+        "title": "Wi-Fi and charging",
+        "text": "Dedicated power socket at every seat with high-speed dual-band study Wi-Fi."
+      },
+      {
+        "title": "Reference shelves",
+        "text": "Curated competitive exam journals, daily newspapers, and quiet reading tables."
+      },
+      {
+        "title": "Drinking water",
+        "text": "RO purified cold and warm drinking water dispensers with hygienic refreshment corners."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do I join the library?",
+        "a": "Click Apply for Membership anywhere on the website, choose your preferred study plan, and submit your online application. Our administration team reviews applications promptly and sends your Library ID invitation upon approval."
+      },
+      {
+        "q": "How do I mark attendance?",
+        "a": "Sign in to the Student Portal, verify your location at the library entrance, and scan the daily QR code displayed at the desk on both entry and exit."
+      },
+      {
+        "q": "Can I upgrade or switch my membership plan later?",
+        "a": "Yes. Visit the desk or speak with the library administrator to switch between 4-hour, 8-hour, or quarterly study plans at any time."
+      }
+    ],
+    "sections": {
+      "about": true,
+      "facilities": true,
+      "membership": true,
+      "rules": true,
+      "faqs": true,
+      "notices": true,
+      "contact": true
+    },
+    "latitude": 28.6814,
+    "longitude": 77.2225,
+    "geofenceRadius": 50,
+    "minAccuracy": 100,
+    "gpsEnabled": true,
+    "qrValidityDays": 30,
+    "lateAfterTime": "10:00",
+    "openTime": "06:00",
+    "closeTime": "23:00",
+    "timeZone": "Asia/Kolkata"
+  },
+  "students": [],
+  "attendanceSessions": [],
+  "payments": [],
+  "plans": [
+    {
+      "id": "plan_monthly_4h",
+      "created_date": "2026-12-02T07:07:06.114Z",
+      "updated_date": "2026-12-02T07:07:06.114Z",
+      "created_by_id": "system",
+      "name": "Monthly — 4 hours",
+      "description": "Ideal for college students and evening exam preparation with a dedicated reading desk.",
+      "price": 800,
+      "validityDays": 30,
+      "dailyHours": 4,
+      "graceMinutes": 15,
+      "admissionFee": 100,
+      "deposit": 0,
+      "overtimeRate": 30,
+      "terms": "Valid for 30 consecutive days. Includes Wi-Fi, desk charging, and RO drinking water.",
+      "active": true
+    },
+    {
+      "id": "plan_monthly_8h",
+      "created_date": "2026-12-02T07:07:06.114Z",
+      "updated_date": "2026-12-02T07:07:06.114Z",
+      "created_by_id": "system",
+      "name": "Monthly — 8 hours",
+      "description": "Most popular full-day study pass for UPSC, GATE, CA, and medical aspirants.",
+      "price": 1400,
+      "validityDays": 30,
+      "dailyHours": 8,
+      "graceMinutes": 20,
+      "admissionFee": 100,
+      "deposit": 200,
+      "overtimeRate": 25,
+      "terms": "Valid for 30 consecutive days. Refundable locker deposit returned upon exit.",
+      "active": true
+    },
+    {
+      "id": "plan_quarterly_4h",
+      "created_date": "2026-12-02T07:07:06.114Z",
+      "updated_date": "2026-12-02T07:07:06.114Z",
+      "created_by_id": "system",
+      "name": "Quarterly — 4 hours",
+      "description": "Best value 90-day commitment for consistent daily reading habits with zero admission fee.",
+      "price": 2200,
+      "validityDays": 90,
+      "dailyHours": 4,
+      "graceMinutes": 15,
+      "admissionFee": 0,
+      "deposit": 0,
+      "overtimeRate": 25,
+      "terms": "Valid for 90 consecutive days. Admission fee waived on quarterly enrolment.",
+      "active": true
+    }
+  ],
+  "notices": [
+    {
+      "id": "notice_welcome",
+      "created_date": "2026-12-02T07:07:06.114Z",
+      "updated_date": "2026-12-02T07:07:06.114Z",
+      "created_by_id": "system",
+      "title": "Welcome to the library",
+      "body": "Use the Student Portal to mark your attendance every day on entry and exit. New applicants can now apply directly online using the Apply for Membership portal.",
+      "pinned": true,
+      "showOnWebsite": true,
+      "status": "published",
+      "publishAt": "",
+      "expiresAt": "",
+      "audience": "all",
+      "studentIds": [],
+      "readBy": []
+    }
+  ],
+  "qrTokens": [],
+  "staffMembers": [],
+  "auditEvents": [],
+  "applications": [],
+  "counters": {
+    "receiptNumber": 0,
+    "applicationSeq": 0
+  }
+}

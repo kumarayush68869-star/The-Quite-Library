@@ -1,0 +1,782 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 3676 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(LIBROFLOW - COMPLETE REBUILD BRIEF) Tj T*
+(A study-library management system: public website, student portal, admin panel.) Tj T*
+(Everything below is what the current app does. Follow it top to bottom and the) Tj T*
+(result is the same app, with no editing afterwards.) Tj T*
+T*
+(=====================================================================) Tj T*
+(1. WHAT YOU ARE BUILDING) Tj T*
+(=====================================================================) Tj T*
+(LibroFlow runs a single-location study library \(reading room / study hall\).) Tj T*
+(It has three surfaces:) Tj T*
+T*
+(1. A public website \(no login\) that markets the library: hero, about,) Tj T*
+(   facilities, membership plans, app download, rules, FAQ, notices, contact.) Tj T*
+(2. A student portal \(login\) where a member sees their Library ID card,) Tj T*
+(   marks attendance by verifying GPS location and scanning the daily QR code,) Tj T*
+(   and reads their attendance history, fees and notices.) Tj T*
+(3. A library admin panel \(login + staff permissions\) for the owner and staff:) Tj T*
+(   dashboard, students, records, attendance, payments, plans, notices,) Tj T*
+(   staff/user accounts, reports, audit log, data export, settings.) Tj T*
+T*
+(Stack: Base44 app, TanStack Start \(React 19, file-based routes\), Tailwind CSS,) Tj T*
+(shadcn/ui components, lucide-react icons. No other UI libraries.) Tj T*
+T*
+(=====================================================================) Tj T*
+(2. BRAND AND DESIGN SYSTEM) Tj T*
+(=====================================================================) Tj T*
+(Mood: calm, warm, academic, sage green on cream. Light theme only \(the dark) Tj T*
+(class mirrors the light values\). Rounded, soft cards, generous whitespace,) Tj T*
+(serif-free but warm typography.) Tj T*
+T*
+(Colour palette \(exact\):) Tj T*
+(  Forest \(headings, dark ink\)   #344E41) Tj T*
+(  Moss / primary \(buttons\)      #588157) Tj T*
+(  Sage \(muted green accents\)    #A3B18A) Tj T*
+(  Cream \(page background\)       #F8F5EC) Tj T*
+(  Beige \(secondary surfaces\)    #E9E1D2) Tj T*
+(  Ink \(body text\)               #2B3631) Tj T*
+T*
+(CSS tokens in src/index.css \(:root and .dark identical\):) Tj T*
+(  --background: 45 46% 95%      --foreground: 150 12% 17%) Tj T*
+(  --card: 0 0% 100%             --card-foreground: 150 12% 17%) Tj T*
+(  --popover: 0 0% 100%          --popover-foreground: 150 12% 17%) Tj T*
+(  --primary: 119 19% 42%        --primary-foreground: 0 0% 100%) Tj T*
+(  --secondary: 39 34% 87%       --secondary-foreground: 150 20% 25%) Tj T*
+(  --muted: 44 42% 92%           --muted-foreground: 150 8% 36%) Tj T*
+(  --accent: 82 26% 90%          --accent-foreground: 150 20% 25%) Tj T*
+(  --destructive: 0 62% 45%      --destructive-foreground: 0 0% 100%) Tj T*
+(  --border: 40 28% 86%          --input: 40 30% 84%      --ring: 119 19% 42%) Tj T*
+(  --chart-1..5: 119 19% 42% / 82 20% 62% / 150 20% 25% / 39 34% 72% / 28 32% 55%) Tj T*
+(  --radius: 0.75rem) Tj T*
+(  --sidebar-background 45 46% 96%, foreground 150 20% 25%,) Tj T*
+(  sidebar-accent 82 26% 92%, sidebar-border 40 28% 88%) Tj T*
+T*
+(Typography:) Tj T*
+(  --font-heading: "Poppins" \(600 for headings\)) Tj T*
+(  --font-body: "Manrope") Tj T*
+(  --font-display: "Poppins") Tj T*
+(  Loaded from Google Fonts: Manrope 400..700 and Poppins 400..700.) Tj T*
+(  h1-h4 use the heading font and colour #344E41.) Tj T*
+T*
+(Tailwind theme extensions: colours forest, sage, moss, cream, beige, ink plus) Tj T*
+(all shadcn token colours; boxShadow card = "0 1px 2px rgba\(52,78,65,.05\),) Tj T*
+(0 12px 28px -18px rgba\(52,78,65,.28\)"; boxShadow lift = "0 2px 6px) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 3542 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(rgba\(52,78,65,.06\), 0 22px 44px -24px rgba\(52,78,65,.35\)".) Tj T*
+T*
+(Component habits:) Tj T*
+(  Cards: rounded-2xl, border border-border, bg-card, p-5, shadow-card.) Tj T*
+(  Primary button: bg-primary text-primary-foreground, rounded-md, h-9.) Tj T*
+(  Badges: small pill, colour per status \(green active, blue invited, yellow) Tj T*
+(  suspended, gray inactive/archived, red destructive\).) Tj T*
+(  Page headers: PageHeader with font-heading text-2xl/3xl font-semibold) Tj T*
+(  text-forest, muted subtitle, action buttons on the right.) Tj T*
+(  Stat cards: label in uppercase 11px muted, big tabular number in forest,) Tj T*
+(  round accent icon.) Tj T*
+(  Empty states: dashed border, accent circle icon, short explanation.) Tj T*
+(  Numbers money formatted with the rupee symbol and en-IN grouping.) Tj T*
+(  All screens responsive: single column on mobile, grids on desktop.) Tj T*
+T*
+(=====================================================================) Tj T*
+(3. DATA MODEL \(9 entities\)) Tj T*
+(=====================================================================) Tj T*
+(Every entity has the built-in fields id, created_date, updated_date,) Tj T*
+(created_by_id. All nine are admin-only for read/create/update/delete) Tj T*
+(\(user_condition role == admin\), because the server reaches them with the) Tj T*
+(service role after its own permission checks.) Tj T*
+T*
+(3.1 Student) Tj T*
+(  libraryId string \(required\) - "LIB-001") Tj T*
+(  libraryNumber number - 1, 2, 3 ... used to keep IDs consecutive) Tj T*
+(  fullName string \(required\), email string \(required\)) Tj T*
+(  mobile, altMobile, fatherName, motherName, dob, gender, bloodGroup,) Tj T*
+(  address, city, state, pincode, emergencyContact, institution, course string) Tj T*
+(  admissionDate string \(YYYY-MM-DD\)) Tj T*
+(  planId, planName string, dailyHours number) Tj T*
+(  membershipStart, membershipExpiry string \(YYYY-MM-DD\)) Tj T*
+(  totalFee number \(default 0\), discount number \(default 0\)) Tj T*
+(  accountStatus enum: invited, active, suspended, inactive, archived) Tj T*
+(    \(default invited; badge colours blue, green, yellow, gray, gray\)) Tj T*
+(  notes string) Tj T*
+T*
+(3.2 AttendanceSession) Tj T*
+(  studentId \(required\), libraryId, studentName string) Tj T*
+(  checkIn \(required, ISO timestamp\), checkOut string) Tj T*
+(  durationMinutes number) Tj T*
+(  status enum: open, closed \(default open; blue, green\)) Tj T*
+(  dateKey string \(required, YYYY-MM-DD in the library time zone\)) Tj T*
+(  resolvedBy string \(staff email, when a forgotten session is closed by hand\)) Tj T*
+(  note string) Tj T*
+T*
+(3.3 Payment) Tj T*
+(  studentId \(required\), libraryId, studentName string) Tj T*
+(  amount number \(required\)) Tj T*
+(  type enum: payment, refund \(default payment; green, yellow\)) Tj T*
+(  method, reference, paidOn, receiptNo, recordedBy, note string) Tj T*
+(  receiptNumber number \(used to build RCT-00001\)) Tj T*
+T*
+(3.4 MembershipPlan) Tj T*
+(  name \(required\), description string, price number \(required\)) Tj T*
+(  validityDays number \(default 30\), dailyHours number \(default 4\)) Tj T*
+(  graceMinutes number \(default 0\), admissionFee number \(default 0\)) Tj T*
+(  deposit number \(default 0\), overtimeRate number \(default 0, per extra hour\)) Tj T*
+(  terms string, active boolean \(default true\)) Tj T*
+T*
+(3.5 Notice) Tj T*
+(  title \(required\), body \(required\)) Tj T*
+(  pinned boolean \(default false\), showOnWebsite boolean \(default false\)) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3340 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(  status enum: draft, published \(default published; gray, green\)) Tj T*
+(  publishAt, expiresAt string) Tj T*
+(  audience enum: all, selected \(default all\)) Tj T*
+(  studentIds array of strings \(when audience is selected\)) Tj T*
+(  readBy array of strings \(student ids that have read it\)) Tj T*
+T*
+(3.6 QrToken) Tj T*
+(  token \(required, long random string\), dateKey \(required\)) Tj T*
+(  expiresAt \(required, ISO timestamp\)) Tj T*
+(  status enum: active, revoked \(default active; green, red\)) Tj T*
+T*
+(3.7 LibrarySettings \(one record, the global configuration\)) Tj T*
+(  libraryName, logoUrl, address, phone, email, hoursText string) Tj T*
+(  heroTitle, heroSubtitle, heroImage, apkUrl, about, rules string) Tj T*
+(  facilities array of { title, text }) Tj T*
+(  faqs array of { q, a }) Tj T*
+(  sections object of booleans: about, facilities, membership, rules, faqs,) Tj T*
+(    notices, contact) Tj T*
+(  latitude number, longitude number) Tj T*
+(  geofenceRadius number \(default 50 metres\), minAccuracy number \(default 100\)) Tj T*
+(  gpsEnabled boolean \(default true\)) Tj T*
+(  qrValidityDays number \(default 30\) - one active code at a time) Tj T*
+(  lateAfterTime string "HH:MM" - check-ins after this are late) Tj T*
+(  openTime, closeTime string "HH:MM") Tj T*
+(  timeZone string \(default "Asia/Kolkata"\)) Tj T*
+T*
+(3.8 StaffMember) Tj T*
+(  fullName \(required\), email \(required\), mobile string) Tj T*
+(  roleTitle string, permissions array of strings) Tj T*
+(  status enum: invited, active, suspended \(default invited; blue, green, red\)) Tj T*
+(  notes string) Tj T*
+T*
+(3.9 AuditEvent) Tj T*
+(  action \(required\) e.g. student.created, student.updated, student.deleted,) Tj T*
+(    student.invite_resent, student.active, qr.generated, qr.revoked,) Tj T*
+(    attendance.resolved, attendance.rejected, payment.payment,) Tj T*
+(    payment.refund, settings.updated, user.removed, users.cleared) Tj T*
+(  actor string \(email\), entityType, entityId, details string) Tj T*
+T*
+(Built-in User entity \(platform\): fields id, email, full_name, role) Tj T*
+(\(admin | user\) and created_date. Never create User records directly; people) Tj T*
+(join by invitation or sign-up.) Tj T*
+T*
+(=====================================================================) Tj T*
+(4. ROLES, PERMISSIONS AND AUTH) Tj T*
+(=====================================================================) Tj T*
+(Tiers shown in the admin panel:) Tj T*
+(  Owner - a User whose role is admin \(full access, including user accounts\).) Tj T*
+(  Admin - a User with role user whose StaffMember record holds every) Tj T*
+(          permission and status active.) Tj T*
+(  User  - everyone else: student portal only.) Tj T*
+T*
+(Permission keys \(src/lib/access.js\):) Tj T*
+(  students.view, students.manage) Tj T*
+(  attendance.view, attendance.manage) Tj T*
+(  payments.view, payments.manage) Tj T*
+(  plans.manage, notices.manage, settings.manage) Tj T*
+(  audit.view, staff.manage, export.manage) Tj T*
+("manage" always implies the matching "view". Owners pass every check.) Tj T*
+T*
+(Auth: Base44 platform auth. Email + password, Google sign-in, email code) Tj T*
+(verification on sign-up, password reset, optional MFA. Routes:) Tj T*
+(  /login, /register, /forgot-password, /reset-password, /mfa) Tj T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4443 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(All authenticated pages live under a pathless "_authed" layout whose) Tj T*
+(beforeLoad calls requireSignedIn; admin pages additionally redirect to) Tj T*
+(/admin when the signed-in user lacks the page's permission.) Tj T*
+T*
+(Staff and students are invited with the platform invite API \(role "user"\).) Tj T*
+(Inviting is a manual action, never automatic.) Tj T*
+T*
+(=====================================================================) Tj T*
+(5. ROUTES / SCREENS) Tj T*
+(=====================================================================) Tj T*
+(Public \(no login\):) Tj T*
+(  /                 Public website. Sections driven by LibrarySettings:) Tj T*
+(                    hero \(image, title, subtitle, Join CTA, Sign in\),) Tj T*
+(                    about, facilities grid, membership plan cards \(price,) Tj T*
+(                    validity, daily hours\), app download \(only when apkUrl is) Tj T*
+(                    set: APK button + steps\), rules list, FAQ accordion,) Tj T*
+(                    notices \(published + showOnWebsite + live dates\),) Tj T*
+(                    contact \(address, phone, email, hours, map\).) Tj T*
+(                    A section disappears when its toggle is off.) Tj T*
+(  /login /register /forgot-password /reset-password /mfa) Tj T*
+T*
+(Authenticated, shared:) Tj T*
+(  /portal           Chooser: admin panel \(staff only\) or student portal.) Tj T*
+(  /admin            \(pathless admin layout with sidebar\)) Tj T*
+T*
+(Admin pages:) Tj T*
+(  /admin                     Dashboard: stat cards \(students, inside now,) Tj T*
+(                             present today, absent, admissions this month,) Tj T*
+(                             month revenue, year revenue, pending dues\),) Tj T*
+(                             14-day visit trend chart, recent audit events,) Tj T*
+(                             quick links. Each block only shows when the) Tj T*
+(                             permission allows it.) Tj T*
+(  /admin/students            Student list: search by name/email/Library ID,) Tj T*
+(                             status filter, CSV export, Add student dialog.) Tj T*
+(                             Each row has a three-dot menu: View, Edit,) Tj T*
+(                             Send email, Resend invitation, Set status,) Tj T*
+(                             Delete.) Tj T*
+(  /admin/records             Same list in card form, opening a student file.) Tj T*
+(  /admin/records/$studentId  Student file: profile + ID card, sessions table,) Tj T*
+(                             payments table, outstanding balance, add payment.) Tj T*
+(  /admin/attendance          Live attendance: who is inside, open sessions,) Tj T*
+(                             generate/revoke the daily QR code \(renders a QR) Tj T*
+(                             image with the token\), close forgotten sessions.) Tj T*
+(  /admin/attendance-history  Searchable history by day and student.) Tj T*
+(  /admin/payments            Fee ledger: record payment/refund, receipts) Tj T*
+(                             \(RCT-00001\), filters, totals, dues.) Tj T*
+(  /admin/plans               Membership plans CRUD.) Tj T*
+(  /admin/notices             Notices CRUD, publish/draft, pin, choose) Tj T*
+(                             audience \(all or selected students\), website) Tj T*
+(                             visibility, schedule and expiry.) Tj T*
+(  /admin/staff               StaffMember CRUD and per-permission access.) Tj T*
+(  /admin/users               User Accounts: every login with tier badge,) Tj T*
+(                             search, tier selector \(Owner/Admin/User\),) Tj T*
+(                             per-user access dialog, per-user Delete button) Tj T*
+(                             \(confirmation dialog\), and a "Delete all users") Tj T*
+(                             button in the header \(confirmation dialog;) Tj T*
+(                             removes every student and staff login, keeps) Tj T*
+(                             admin accounts\).) Tj T*
+(  /admin/reports             Attendance and payment trend charts plus tables.) Tj T*
+(  /admin/audit               Audit log with action, actor, entity, time in the) Tj T*
+(                             library time zone, searchable.) Tj T*
+(  /admin/export              Data Export: build a full ZIP, plus the) Tj T*
+(                             destructive "Delete all data and start over".) Tj T*
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 3751 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(  /admin/settings            Tabs: Profile \(name, logo, contact, hours\),) Tj T*
+(                             Location & attendance \(GPS toggle, map picker,) Tj T*
+(                             radius, accuracy, QR validity, open/close, late) Tj T*
+(                             after, time zone\), Website \(hero text and image) Tj T*
+(                             upload, about, facilities, rules, FAQs, APK link,) Tj T*
+(                             section toggles\), Data export shortcut.) Tj T*
+T*
+(Student portal:) Tj T*
+(  /student            Overview: ID card, membership status, today's minutes,) Tj T*
+(                      balance, quick actions.) Tj T*
+(  /student/attendance Mark attendance: verify location, scan QR, entry/exit.) Tj T*
+(  /student/history    Session history with durations.) Tj T*
+(  /student/payments   Fees paid, receipts, outstanding balance.) Tj T*
+(  /student/notices    Notices addressed to them; opening marks as read.) Tj T*
+(  /student/profile    Personal details and Library ID card.) Tj T*
+T*
+(=====================================================================) Tj T*
+(6. SERVER FUNCTIONS \(src/lib/server-fns.js and friends\)) Tj T*
+(=====================================================================) Tj T*
+(All run server-side with the service-role client after a permission or) Tj T*
+(sign-in check.) Tj T*
+T*
+(Public:) Tj T*
+(  resolveLibraryId\({libraryId}\) -> {email} or {email:null}. Used by the) Tj T*
+(    student sign-up form to map a Library ID to the invited email.) Tj T*
+(  getPublicSite\(\) -> {site, plans, notices}: settings merged over defaults,) Tj T*
+(    active plans, live website notices \(published, showOnWebsite, inside) Tj T*
+(    publishAt/expiresAt, pinned first, max 6\). POST so it is never cached.) Tj T*
+T*
+(Students \(permission students.manage\):) Tj T*
+(  createStudent\(profile\)  Unique email check, next libraryNumber,) Tj T*
+(    libraryId LIB-### , admissionDate today, accountStatus invited,) Tj T*
+(    applies the chosen plan \(name, dailyHours, membershipStart today,) Tj T*
+(    membershipExpiry today + validityDays, totalFee = price + admissionFee\),) Tj T*
+(    writes an audit event. No email is sent.) Tj T*
+(  updateStudent\({id, ...profile}\)  Same fields, unique email check, plan) Tj T*
+(    change re-dates the membership.) Tj T*
+(  deleteStudent\({id}\)  Deletes the student, their attendance sessions and) Tj T*
+(    their payments, then renumbers every remaining student so Library IDs) Tj T*
+(    stay consecutive \(LIB-001, LIB-002, ...\). Audited.) Tj T*
+(  resendInvite\({id}\)  Sends the platform invitation again.) Tj T*
+(  setStudentStatus\({id,status}\)  active | suspended | inactive | archived.) Tj T*
+T*
+(Attendance / QR \(attendance.manage\):) Tj T*
+(  generateQr\(\)  Revokes every active token, creates a new 64+ character) Tj T*
+(    token valid for settings.qrValidityDays days.) Tj T*
+(  revokeQr\({id}\)) Tj T*
+(  resolveSession\({sessionId, reason}\)  Closes an open session by hand,) Tj T*
+(    stores the duration, the staff email and the reason.) Tj T*
+T*
+(Payments \(payments.manage\):) Tj T*
+(  recordPayment\({studentId, amount, type, method, reference, paidOn, note}\)) Tj T*
+(    Increments the receipt number, builds RCT-00001, copies libraryId and) Tj T*
+(    student name, stamps recordedBy.) Tj T*
+T*
+(Settings \(settings.manage\):) Tj T*
+(  saveSettings\({patch}\)  Upserts the single LibrarySettings record.) Tj T*
+T*
+(Dashboards:) Tj T*
+(  getAdminDashboard\(\)  Returns only the blocks the caller may see.) Tj T*
+T*
+(Student \(any signed-in user, matched to a Student by email\):) Tj T*
+(  verifyLocation\({lat,lng,accuracy}\)  Geofence check, returns ok/message.) Tj T*
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 4088 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(  markAttendance\({lat,lng,accuracy,token}\)) Tj T*
+(    Rejects: no profile, inactive account, GPS failure, unknown token,) Tj T*
+(    revoked token, expired token, a repeat attempt within 15 seconds.) Tj T*
+(    If an open session exists it closes it and returns the duration, the) Tj T*
+(    total minutes today and any overtime beyond the plan's dailyHours.) Tj T*
+(    Otherwise checks membership expiry, opens a session and returns entry.) Tj T*
+(    Every rejection is audited.) Tj T*
+(  getMyData\(\)  Student, sessions, payments, notices \(filtered to them\),) Tj T*
+(    balance, and settings hints. First visit flips invited -> active.) Tj T*
+(  markNoticeRead\({id}\)) Tj T*
+T*
+(Accounts \(staff.manage\):) Tj T*
+(  listUserAccounts\(\)  Every User with tier, staff record and student link.) Tj T*
+(  setUserTier\({id,email,fullName,tier}\)  owner/admin/user; cannot change) Tj T*
+(    your own; only an Owner may change an Owner.) Tj T*
+(  deleteUserAccount\({id}\)  Removes one login plus its staff record, audited.) Tj T*
+(    Cannot remove yourself.) Tj T*
+(  deleteAllUserAccounts\(\)  Removes every non-admin login \(and their staff) Tj T*
+(    records\), keeps admin accounts, audited.) Tj T*
+(  saveUserAccess\({email,fullName,roleTitle,permissions}\)) Tj T*
+T*
+(Export / reset:) Tj T*
+(  exportAllData\(\)  Reads every entity page by page and returns a payload.) Tj T*
+(  wipeAllData\(\)  Deletes every record of all nine entities, then deletes) Tj T*
+(    every non-admin login. Admin accounts stay so the library can be) Tj T*
+(    signed into again. Returns per-entity counts.) Tj T*
+T*
+(=====================================================================) Tj T*
+(7. BUSINESS RULES \(must match exactly\)) Tj T*
+(=====================================================================) Tj T*
+(Library IDs: LIB- + three-digit zero-padded number. New students take the) Tj T*
+(  highest number + 1. Deleting a student renumbers everyone below so there) Tj T*
+(  are never gaps.) Tj T*
+(Balance of a student: totalFee - discount - sum\(payments\) + sum\(refunds\).) Tj T*
+(  Never negative in the dues display.) Tj T*
+(Receipts: RCT- + five-digit padded receipt number.) Tj T*
+(Attendance: a session is open until the next scan or a manual close.) Tj T*
+(  dateKey is the library-time-zone date, not UTC.) Tj T*
+(  Daily limit = student.dailyHours * 60; overtime = max\(0, today - limit\).) Tj T*
+(  A student may not check in when membershipExpiry < today.) Tj T*
+(  A student may not check in twice inside 15 seconds.) Tj T*
+(Geofence: haversine distance between the device and settings.latitude /) Tj T*
+(  longitude must be <= geofenceRadius \(default 50 m\) and the reported) Tj T*
+(  accuracy must be <= minAccuracy \(default 100 m\). GPS can be switched off) Tj T*
+(  by the owner, in which case only the QR code is required.) Tj T*
+(QR: exactly one active token at a time; generating revokes the previous one.) Tj T*
+(  Codes expire after qrValidityDays and stop working immediately when) Tj T*
+(  revoked or expired.) Tj T*
+(Time zone: every timestamp is stored in UTC and displayed in the library) Tj T*
+(  time zone \(settings.timeZone, default Asia/Kolkata\) using en-IN) Tj T*
+(  formatting. Naive timestamps \(no trailing Z\) must be read as UTC,) Tj T*
+(  otherwise they show hours in the past.) Tj T*
+(Notices: visible only when status is published, the date window is open,) Tj T*
+(  and \(for website\) showOnWebsite is on. Audience selected means only the) Tj T*
+(  listed student ids see it. Opening it adds the student id to readBy.) Tj T*
+(Audit: every state change by staff is written to AuditEvent with actor,) Tj T*
+(  action, entity and a short detail. The audit list shows local time.) Tj T*
+(Deletion: "Delete all data and start over" removes all nine entities and) Tj T*
+(  all non-admin logins; admins survive. Individual deletion is separate and) Tj T*
+(  always asks for confirmation.) Tj T*
+T*
+(=====================================================================) Tj T*
+(8. EXPORT ZIP CONTENTS) Tj T*
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 4131 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(=====================================================================) Tj T*
+(Students/ \(students.csv, students.json\)) Tj T*
+(Attendance/ \(sessions.csv, daily-summary.csv\)) Tj T*
+(Finance/ \(payments.csv, refunds.csv, balances.csv\)) Tj T*
+(Academic/ \(plans.csv, notices.csv\)) Tj T*
+(Analytics/ \(summary.json, trends.csv, dashboard.png\)) Tj T*
+(Reports/ \(library-report.pdf\)) Tj T*
+(Settings/ \(library-settings.json, staff.csv, roles.csv\)) Tj T*
+(Other_Data/ \(audit-log.csv, qr-history.csv without token values,) Tj T*
+(  manifest.json\)) Tj T*
+(Built in the browser with JSZip-style packaging; the download starts) Tj T*
+(automatically. Passwords, tokens, keys and QR values are never included.) Tj T*
+T*
+(=====================================================================) Tj T*
+(9. PUBLIC WEBSITE COPY \(defaults\)) Tj T*
+(=====================================================================) Tj T*
+(Library name: "Your Library" \(owner replaces it\)) Tj T*
+(Hero title: "A focused space to learn, read and achieve more.") Tj T*
+(Hero subtitle: "Quiet study spaces, helpful facilities and flexible) Tj T*
+(membership options.") Tj T*
+(Hero image: a warm library interior photo \(Unsplash 1521587760476-6c12a4b040da\).) Tj T*
+(About: "We are a single-location study library built for students who want a) Tj T*
+(calm, distraction-free place to prepare. Update this introduction from the) Tj T*
+(Admin Panel.") Tj T*
+(Facilities: Silent study halls / Wi-Fi and charging / Reference shelves /) Tj T*
+(Drinking water \(each with one short line\).) Tj T*
+(Rules: maintain silence; carry your Library ID and mark attendance on entry) Tj T*
+(and exit; keep belongings and premises tidy; respect the daily hours of your) Tj T*
+(plan.) Tj T*
+(FAQs: "How do I join the library?" - visit the desk, the owner creates the) Tj T*
+(account and emails an invitation. "How do I mark attendance?" - open the) Tj T*
+(portal, verify location, scan the daily QR code at the entrance.) Tj T*
+(All of these are editable from Admin > Settings > Website and immediately) Tj T*
+(change the live homepage.) Tj T*
+T*
+(=====================================================================) Tj T*
+(10. BUILD ORDER) Tj T*
+(=====================================================================) Tj T*
+(1. Create the nine entities with the fields, enums and admin-only RLS above.) Tj T*
+(2. Add src/index.css tokens, fonts, tailwind theme colours and shadows.) Tj T*
+(3. Build the shared bits: PageHeader, StatCard, EmptyState, Card, Field.) Tj T*
+(4. Auth routes and the pathless authenticated layout with the permission gate.) Tj T*
+(5. Server functions: settings, students, QR, attendance, payments, accounts,) Tj T*
+(   export, reset.) Tj T*
+(6. Public site: header, hero, sections, footer, driven by getPublicSite.) Tj T*
+(7. Admin layout and each admin page listed in section 5.) Tj T*
+(8. Student portal pages.) Tj T*
+(9. Seed one LibrarySettings record with the defaults, and two membership) Tj T*
+(   plans \(e.g. Monthly 4 hours and Monthly 8 hours\) so the site looks complete.) Tj T*
+(10. Test: create a student, edit it, delete it and confirm renumbering;) Tj T*
+(    generate a QR code; mark attendance from the portal; record a payment and) Tj T*
+(    check the balance; publish a notice and see it on the homepage; change the) Tj T*
+(    hero image and see the homepage update; open User Accounts and delete one) Tj T*
+(    user \(confirmation\) and all users \(confirmation\); run Delete all data and) Tj T*
+(    confirm the app returns to an empty state with admins still able to sign in.) Tj T*
+T*
+(=====================================================================) Tj T*
+(APPENDIX A - SCREEN BY SCREEN ELEMENT CHECKLIST) Tj T*
+(=====================================================================) Tj T*
+(PUBLIC HOME \(/\)) Tj T*
+(  Sticky header: logo mark \(rounded square, primary colour, initials\) and) Tj T*
+(  library name on the left; on desktop the section links \(About, Facilities,) Tj T*
+(  Membership, Rules, FAQ, Notices, Contact\) plus "Sign in" button; on mobile a) Tj T*
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 4423 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(  menu button opening a sheet with the same links.) Tj T*
+(  Hero: full-width image \(settings.heroImage\) with a dark gradient scrim so) Tj T*
+(  white text stays readable, the hero title, the subtitle, a primary) Tj T*
+(  "Join the library" button and a secondary "Sign in" button.) Tj T*
+(  About: one column of body text on desktop, heading on the left.) Tj T*
+(  Facilities: 2-column \(mobile\) / 4-column \(desktop\) grid of cards, each with) Tj T*
+(  a title and one line of text.) Tj T*
+(  Membership: plan cards, each showing name, price per period, validity in) Tj T*
+(  days, daily hours, description and a "Enquire at the desk" note; the) Tj T*
+(  popular plan card is emphasised with a primary border.) Tj T*
+(  App download \(only when apkUrl is set\): a card with the app icon, "Get the) Tj T*
+(  Android app", the APK button and two short installation steps.) Tj T*
+(  Rules: numbered list of lines split from the rules text.) Tj T*
+(  FAQ: accordion, one item per question.) Tj T*
+(  Notices: up to six cards, pinned first, each with a pin badge and body text.) Tj T*
+(  Contact: address, phone, email, opening hours, and a map frame when) Tj T*
+(  latitude and longitude are set.) Tj T*
+(  Footer: library name, one-line description, quick links, contact details) Tj T*
+(  and a copyright line.) Tj T*
+T*
+(STUDENT PORTAL) Tj T*
+(  Layout: top bar with the library name, the student's name and sign out;) Tj T*
+(  bottom tab bar on mobile \(Home, Attendance, History, Fees, Notices,) Tj T*
+(  Profile\) and a sidebar on desktop.) Tj T*
+(  Home: ID card \(name, Library ID, plan, validity\), four stat tiles \(minutes) Tj T*
+(  today, sessions this month, outstanding balance, membership days left\),) Tj T*
+(  the check-in/check-out button and the latest notice.) Tj T*
+(  Attendance: "Verify my location" button showing the GPS result, then the) Tj T*
+(  QR scanner \(camera\), then a result card: entry or exit, time, duration,) Tj T*
+(  total minutes today, overtime warning.) Tj T*
+(  History: table of sessions with date, in, out, duration, status badge.) Tj T*
+(  Fees: balance card, payment table with receipts, download receipt.) Tj T*
+(  Notices: list; opening one marks it read and hides the unread dot.) Tj T*
+(  Profile: read-only personal details plus the ID card.) Tj T*
+T*
+(ADMIN PANEL) Tj T*
+(  Layout: left sidebar \(desktop\) with grouped links and the signed-in user's) Tj T*
+(  name and tier at the bottom; on mobile a top bar with a menu sheet. Every) Tj T*
+(  link is hidden when the staff member lacks its permission.) Tj T*
+(  Dashboard: stat cards, a 14-day bar chart, a "who is inside" list and the) Tj T*
+(  latest audit events; each block hidden without its permission.) Tj T*
+(  Students: search box, status filter, CSV button, "Add student"; table on) Tj T*
+(  desktop and cards on mobile; each row has a three-dot menu \(View, Edit,) Tj T*
+(  Send email, Resend invitation, Set status, Delete\).) Tj T*
+(  Add/Edit student dialog: personal details, contact, address, academic,) Tj T*
+(  membership plan, discount, notes; validation messages inline; success toast.) Tj T*
+(  Student file: header with name, Library ID and status, an ID card, three) Tj T*
+(  tabs \(Attendance, Payments, Notes\), the balance card and "Record payment".) Tj T*
+(  Attendance: QR card \(image, token, expiry, Generate / Revoke\), the inside) Tj T*
+(  list and open sessions with "Close session" and a reason field.) Tj T*
+(  Attendance history: date picker, student search, table, totals.) Tj T*
+(  Payments: "Record payment" button, filters by type and month, table with) Tj T*
+(  receipt number, student, amount, method, date; totals row.) Tj T*
+(  Plans: card grid with edit and delete, "Add plan" dialog.) Tj T*
+(  Notices: list with status badges, pin toggle, website toggle, audience) Tj T*
+(  picker, schedule fields.) Tj T*
+(  Staff: table with status badge, permissions summary, edit dialog containing) Tj T*
+(  the permission checkboxes grouped by area.) Tj T*
+(  User Accounts: role legend, search, "Delete all users" in the header, one) Tj T*
+(  card per account with tier badge, Library ID badge when the person is a) Tj T*
+(  student, tier selector, "Permissions" button and a red "Delete" button.) Tj T*
+(  Reports: date range, attendance chart, payment chart, two tables, print.) Tj T*
+(  Audit: search, action filter, table with local time.) Tj T*
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 4182 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(  Export: export card, contents list, rebuild brief card, destructive reset) Tj T*
+(  card with its own confirmation dialog.) Tj T*
+(  Settings: tabs Profile / Location & attendance / Website / Export.) Tj T*
+T*
+(=====================================================================) Tj T*
+(APPENDIX B - LIBRARYSETTINGS FIELD REFERENCE) Tj T*
+(=====================================================================) Tj T*
+(libraryName   text    "Your Library"   header, footer, ID card, emails) Tj T*
+(logoUrl       image   empty            header logo when set) Tj T*
+(address       text    empty            contact section, footer) Tj T*
+(phone         text    empty            contact section, footer) Tj T*
+(email         text    empty            contact section, footer) Tj T*
+(hoursText     text    empty            contact section, footer) Tj T*
+(heroTitle     text    see defaults     hero heading) Tj T*
+(heroSubtitle  text    see defaults     hero paragraph) Tj T*
+(heroImage     image   Unsplash library hero background image) Tj T*
+(apkUrl        text    empty            shows the app download section when set) Tj T*
+(about         text    see defaults     about section) Tj T*
+(facilities    list    four defaults    facilities grid) Tj T*
+(rules         text    four lines       rules list \(one rule per line\)) Tj T*
+(faqs          list    two defaults     FAQ accordion) Tj T*
+(sections      object  all true         toggles each public section) Tj T*
+(latitude      number  empty            geofence centre and map) Tj T*
+(longitude     number  empty            geofence centre and map) Tj T*
+(geofenceRadius number 50               allowed distance in metres) Tj T*
+(minAccuracy   number  100              worst acceptable GPS accuracy) Tj T*
+(gpsEnabled    boolean true             switch off to require only the QR code) Tj T*
+(qrValidityDays number 30               life of a generated code) Tj T*
+(lateAfterTime text    empty            check-ins after this are late) Tj T*
+(openTime      text    empty            opening time shown in contact) Tj T*
+(closeTime     text    empty            closing time shown in contact) Tj T*
+(timeZone      text    "Asia/Kolkata"   every displayed date and time) Tj T*
+T*
+(=====================================================================) Tj T*
+(APPENDIX C - SEED DATA TO ADD AFTER BUILDING) Tj T*
+(=====================================================================) Tj T*
+(1. LibrarySettings \(one record\):) Tj T*
+(   libraryName "Your Library", heroTitle and heroSubtitle from section 9,) Tj T*
+(   heroImage the Unsplash library photo, facilities and FAQs from section 9,) Tj T*
+(   rules from section 9, all sections true, geofenceRadius 50,) Tj T*
+(   minAccuracy 100, gpsEnabled true, qrValidityDays 30,) Tj T*
+(   timeZone "Asia/Kolkata".) Tj T*
+(2. MembershipPlan "Monthly - 4 hours": price 800, validityDays 30,) Tj T*
+(   dailyHours 4, admissionFee 0, active true.) Tj T*
+(3. MembershipPlan "Monthly - 8 hours": price 1400, validityDays 30,) Tj T*
+(   dailyHours 8, admissionFee 0, active true.) Tj T*
+(4. MembershipPlan "Quarterly - 4 hours": price 2200, validityDays 90,) Tj T*
+(   dailyHours 4, active true.) Tj T*
+(5. Notice "Welcome to the library": published, pinned, showOnWebsite true,) Tj T*
+(   audience all, body "Use the portal to mark your attendance every day.") Tj T*
+T*
+(=====================================================================) Tj T*
+(APPENDIX D - ACCEPTANCE TESTS) Tj T*
+(=====================================================================) Tj T*
+(1. Open / signed out: hero, facilities, plans, rules, FAQ and notices render;) Tj T*
+(   turning a section off in Settings hides it after reload.) Tj T*
+(2. Change the hero image in Settings > Website, save, open /: the new image) Tj T*
+(   shows.) Tj T*
+(3. Sign in as the owner, add a student with a plan: the record is created with) Tj T*
+(   LIB-001, membership expiry today + validity, total fee price + admission,) Tj T*
+(   status invited, and no email is sent.) Tj T*
+(4. Three-dot menu > Send email: the draft opens, is editable, and only the) Tj T*
+(   final Send sends it.) Tj T*
+ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 3023 >>
+stream
+BT
+/F1 9 Tf
+40 802 Td
+12 TL
+(5. Add two more students, delete the first: the remaining students become) Tj T*
+(   LIB-001 and LIB-002, and their attendance and payments are gone.) Tj T*
+(6. Generate a QR code, open the student portal on a phone, verify location) Tj T*
+(   and scan: entry is recorded with the library-local time; scanning again) Tj T*
+(   closes the session with a duration.) Tj T*
+(7. Outside the radius: the portal refuses with a distance message.) Tj T*
+(8. Record a payment of 800 on a 1400 student: balance shows 600 and the) Tj T*
+(   receipt is RCT-00001.) Tj T*
+(9. Publish a notice for one student only: only that student sees it.) Tj T*
+(10. User Accounts: delete one user after confirming; that person can no longer) Tj T*
+(    sign in. Delete all users: every student and staff login is removed,) Tj T*
+(    admins remain.) Tj T*
+(11. Delete all data and start over: every record is gone, the public site shows) Tj T*
+(    defaults, and the admin can still sign in and create records.) Tj T*
+(12. Audit log: each action above appears with the correct local time.) Tj T*
+(13. Export all data: the ZIP downloads and contains every folder listed in) Tj T*
+(    section 8.) Tj T*
+T*
+(=====================================================================) Tj T*
+(APPENDIX E - BUILD FILE MAP) Tj T*
+(=====================================================================) Tj T*
+(src/index.css                     design tokens, fonts, neutral overrides) Tj T*
+(tailwind.config.js                colours, shadows, font families) Tj T*
+(src/routes/__root.jsx             document, providers, toaster) Tj T*
+(src/routes/_site.jsx              public layout wrapper) Tj T*
+(src/routes/_site/index.jsx        public home page) Tj T*
+(src/routes/_authed.jsx            sign-in gate for every app page) Tj T*
+(src/routes/_authed/portal.jsx     chooser after sign-in) Tj T*
+(src/routes/_authed/admin.jsx      admin layout with permission gate) Tj T*
+(src/routes/_authed/admin/*.jsx    one file per admin page \(section 5\)) Tj T*
+(src/routes/_authed/student/*.jsx  one file per student page \(section 5\)) Tj T*
+(src/routes/login|register|forgot-password|reset-password|mfa.jsx) Tj T*
+(src/components/site/*             header, hero, sections, footer) Tj T*
+(src/components/admin/*            dialogs, tables, cards, settings tabs) Tj T*
+(src/components/admin/users/*      account card, access dialog, delete dialogs) Tj T*
+(src/components/student/*          ID card, QR scanner, data gate) Tj T*
+(src/components/shared/Bits.jsx    PageHeader, StatCard, EmptyState, Card, Field) Tj T*
+(src/lib/server-fns.js             all server functions) Tj T*
+(src/lib/access.js                 permission catalogue and helpers) Tj T*
+(src/lib/library-utils.js          geofence, time zone and formatting helpers) Tj T*
+(src/lib/siteDefaults.js           default public copy) Tj T*
+(src/lib/export-*.js               ZIP, charts and PDF report builders) Tj T*
+(src/lib/rebuild-prompt.js         this document) Tj T*
+T*
+ET
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000177 00000 n 
+0000000272 00000 n 
+0000000398 00000 n 
+0000004126 00000 n 
+0000004252 00000 n 
+0000007846 00000 n 
+0000007972 00000 n 
+0000011364 00000 n 
+0000011492 00000 n 
+0000015988 00000 n 
+0000016116 00000 n 
+0000019920 00000 n 
+0000020048 00000 n 
+0000024189 00000 n 
+0000024317 00000 n 
+0000028501 00000 n 
+0000028629 00000 n 
+0000033105 00000 n 
+0000033233 00000 n 
+0000037468 00000 n 
+0000037596 00000 n 
+trailer
+<< /Size 24 /Root 1 0 R >>
+startxref
+40672
+%%EOF

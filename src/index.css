@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #344E41;
+  --color-moss: #588157;
+  --color-sage: #A3B18A;
+  --color-cream: #F8F5EC;
+  --color-beige: #E9E1D2;
+  --color-ink: #2B3631;
+
+  --color-background: hsl(45 46% 95%);
+  --color-foreground: hsl(150 12% 17%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(150 12% 17%);
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(150 12% 17%);
+  --color-primary: hsl(119 19% 42%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  --color-secondary: hsl(39 34% 87%);
+  --color-secondary-foreground: hsl(150 20% 25%);
+  --color-muted: hsl(44 42% 92%);
+  --color-muted-foreground: hsl(150 8% 36%);
+  --color-accent: hsl(82 26% 90%);
+  --color-accent-foreground: hsl(150 20% 25%);
+  --color-destructive: hsl(0 62% 45%);
+  --color-destructive-foreground: hsl(0 0% 100%);
+  --color-border: hsl(40 28% 86%);
+  --color-input: hsl(40 30% 84%);
+  --color-ring: hsl(119 19% 42%);
+  --color-sidebar-background: hsl(45 46% 96%);
+  --color-sidebar-foreground: hsl(150 20% 25%);
+  --color-sidebar-accent: hsl(82 26% 92%);
+  --color-sidebar-border: hsl(40 28% 88%);
+
+  --font-heading: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(52, 78, 65, 0.05), 0 12px 28px -18px rgba(52, 78, 65, 0.28);
+  --shadow-lift: 0 2px 6px rgba(52, 78, 65, 0.06), 0 22px 44px -24px rgba(52, 78, 65, 0.35);
+
+  --radius-card: 1rem;
+}
+
+:root,
+.dark {
+  --background: 45 46% 95%;
+  --foreground: 150 12% 17%;
+  --card: 0 0% 100%;
+  --card-foreground: 150 12% 17%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 150 12% 17%;
+  --primary: 119 19% 42%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 39 34% 87%;
+  --secondary-foreground: 150 20% 25%;
+  --muted: 44 42% 92%;
+  --muted-foreground: 150 8% 36%;
+  --accent: 82 26% 90%;
+  --accent-foreground: 150 20% 25%;
+  --destructive: 0 62% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 40 28% 86%;
+  --input: 40 30% 84%;
+  --ring: 119 19% 42%;
+  --chart-1: 119 19% 42%;
+  --chart-2: 82 20% 62%;
+  --chart-3: 150 20% 25%;
+  --chart-4: 39 34% 72%;
+  --chart-5: 28 32% 55%;
+  --radius: 0.75rem;
+  --sidebar-background: 45 46% 96%;
+  --sidebar-foreground: 150 20% 25%;
+  --sidebar-accent: 82 26% 92%;
+  --sidebar-border: 40 28% 88%;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: #F8F5EC;
+    color: #2B3631;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: #344E41;
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #588157;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

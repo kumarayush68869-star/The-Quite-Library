@@ -1,0 +1,6 @@
+{
+  "name": "LibroFlow",
+  "description": "Study-library management system with real-time WebSocket sync, public website, online membership applications, student portal, and admin panel.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
